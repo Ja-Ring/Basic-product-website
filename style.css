@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.btn-outline-success{
+    --bs-btn-font-weight: 600;
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-bg:transparent;
+    --bs-btn-border-color: #fff;
+    --bs-btn-hover-color: rgb(169,221,212);
+    --bs-btn-hover-bg: #fff;
+    --bs-btn-hover-border-color: rgb(169,221,212);
+    --bs-btn-focus-shadow-rgb: #f19d9d;
+    --bs-btn-active-color: rgb(169,221,212);
+    --bs-btn-active-bg: #fff;
+    --bs-btn-active-border-color: rgb(169,221,212);
+  }
+.btn-success{
+    --bs-btn-font-weight: 600;
+    --bs-btn-color: #fff;
+    --bs-btn-bg:#819d9d;
+    --bs-btn-border-color: rgb(169,221,212);
+    --bs-btn-hover-color: #819d9d;
+    --bs-btn-hover-bg: #fff;
+    --bs-btn-hover-border-color: rgb(169,221,212);
+    --bs-btn-focus-shadow-rgb: #f19d9d;
+    --bs-btn-active-color: rgb(169,221,212);
+    --bs-btn-active-bg: #fff;
+    --bs-btn-active-border-color: rgb(169,221,212);
+}
+.search::placeholder{
+     color: white;
+}
+.search:focus::placeholder{
+    color: #819d9d ;
+}
+body{
+    background-image: linear-gradient(to bottom right,rgb(164,221,212),#819d9d);
+}
+.product-search{
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("img/bg2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 1rem 0;
+}
+.footer-icon{
+    font-size: 14px;
+}
